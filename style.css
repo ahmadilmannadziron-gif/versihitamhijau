@@ -1,0 +1,381 @@
+/* ======================= GLOBAL & RESET ======================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+}
+
+/* Warna Dasar Dark Mode */
+:root {
+    --color-dark: #121212;
+    --color-mid-dark: #1F1F1F;
+    --color-text-light: #E0E0E0;
+    --color-text-soft: #AAAAAA;
+    --color-accent: #00ADB5;
+}
+
+body {
+    background-color: var(--color-dark);
+    color: var(--color-text-light);
+    line-height: 1.6;
+    scroll-behavior: smooth;
+}
+
+h1, h2, h3 {
+    color: var(--color-text-light);
+    font-weight: 700;
+}
+
+/* ======================= HEADER & NAVIGASI ======================= */
+header {
+    background-color: var(--color-mid-dark);
+    padding: 18px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+}
+
+header .logo {
+    font-size: 1.6em;
+    font-weight: 800;
+    color: var(--color-accent);
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+}
+
+header nav ul li {
+    margin-left: 30px;
+}
+
+header nav ul li a {
+    color: var(--color-text-light);
+    text-decoration: none;
+    padding: 8px 12px;
+    border-radius: 4px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+header nav ul li a:hover {
+    background-color: #3A3A3A;
+    color: var(--color-accent);
+}
+
+/* ======================= SECTIONS UMUM ======================= */
+.content-section {
+    padding: 80px 50px;
+    text-align: center;
+    border-bottom: 1px solid #3A3A3A;
+}
+
+.alternate-bg {
+    background-color: var(--color-mid-dark);
+}
+
+.content-section h2 {
+    margin-bottom: 35px;
+    font-size: 2.5em;
+    color: var(--color-accent);
+}
+
+/* ======================= HERO SECTION ======================= */
+.hero {
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+        url('beranda.jpg') no-repeat center center/cover;
+    
+    height: 70vh;
+    padding: 0 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-bottom: 5px solid var(--color-accent);
+}
+
+.hero h1 {
+    font-size: 4em;
+    margin-bottom: 15px;
+    text-shadow: 0 0 15px rgba(0, 173, 181, 0.8);
+    letter-spacing: 2px;
+}
+
+.hero p {
+    font-size: 1.4em;
+    margin-bottom: 40px;
+    max-width: 800px;
+    color: var(--color-text-light);
+    font-weight: 300;
+}
+
+/* Tombol */
+.button-large {
+    padding: 14px 35px;
+    font-size: 1.1em;
+    background-color: var(--color-accent);
+    color: var(--color-dark);
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    text-decoration: none;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.button-large:hover {
+    background-color: #007C82;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 15px rgba(0, 173, 181, 0.4);
+}
+
+/* ======================= TENTANG ======================= */
+.about-content {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    max-width: 1000px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.about-content p {
+    font-size: 1.1em;
+}
+
+.profile-photo {
+    width: 200px;
+    height: 200px;
+    min-width: 200px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid var(--color-accent);
+    box-shadow: 0 0 20px rgba(0, 173, 181, 0.6);
+}
+
+/* ======================= PENDIDIKAN ======================= */
+.education-timeline {
+    max-width: 900px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.edu-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    background: #1e1e1e;
+    padding: 20px;
+    border-radius: 14px;
+    border-left: 4px solid var(--color-accent);
+    box-shadow: 0 0 12px rgba(0,0,0,0.35);
+}
+
+.edu-logo {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 2px solid #333;
+}
+
+.edu-info {
+    flex: 1;
+}
+
+.edu-info h3 {
+    margin-bottom: 5px;
+    font-size: 1.4em;
+}
+
+.edu-year {
+    color: #bbbbbb;
+    font-size: 0.9em;
+    margin-bottom: 10px;
+}
+
+.edu-detail {
+    line-height: 1.6;
+    font-size: 1.05em;
+}
+
+
+/* ======================= SKILLS SECTION (PREMIUM) ======================= */
+#skills {
+    padding: 100px 40px;
+}
+
+.skills-title {
+    text-align: center;
+    font-size: 2.8rem;
+    margin-bottom: 60px;
+    color: var(--color-accent);
+    text-shadow: 0 0 20px var(--color-accent);
+}
+
+/* Grid */
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 35px;
+}
+
+/* Kartu */
+.skill-card {
+    background: rgba(0, 25, 30, 0.4);
+    border: 1px solid var(--color-accent);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(0, 173, 181, 0.25);
+    backdrop-filter: blur(10px);
+    transition: 0.35s;
+}
+
+.skill-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 25px var(--color-accent);
+}
+
+.skill-card h3 {
+    font-size: 1.4rem;
+    color: var(--color-accent);
+    margin-bottom: 18px;
+}
+
+.skill-card ul {
+    list-style: none;
+    padding: 0;
+}
+
+.skill-card ul li {
+    margin: 8px 0;
+    font-size: 1.05rem;
+    padding-left: 15px;
+    position: relative;
+}
+
+.skill-card ul li::before {
+    content: "•";
+    color: var(--color-accent);
+    font-size: 1.4rem;
+    position: absolute;
+    left: 0;
+    top: -2px;
+}
+
+/* ======================= PORTOFOLIO ======================= */
+.card-grid {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.service-item {
+    background-color: var(--color-mid-dark);
+    padding: 10px;
+    border-radius: 5px;
+    width: 300px;
+    text-align: left;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.7);
+    transition: transform 0.3s, box-shadow 0.3s;
+    border: 1px solid #333;
+}
+
+.service-item:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.9);
+}
+
+.service-item h3 {
+    color: var(--color-accent);
+    margin-bottom: 10px;
+}
+
+.service-item p {
+    color: var(--color-text-soft);
+    font-size: 0.95em;
+}
+
+.project-link {
+    display: inline-block;
+    color: var(--color-accent);
+    margin-top: 15px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.portfolio-video {
+    width: 100%;
+    max-height: 200px;
+    border-radius: 6px;
+    margin-bottom: 15px;
+}
+
+.portfolio-image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    border: 2px solid #00ADB5;
+    box-shadow: 0 5px 15px rgba(0, 173, 181, 0.25);
+}
+
+
+/* ======================= FOOTER ======================= */
+footer {
+    background-color: var(--color-mid-dark);
+    color: var(--color-text-soft);
+    text-align: center;
+    padding: 30px;
+    border-top: 3px solid var(--color-accent);
+}
+
+/* ======================= RESPONSIVE ======================= */
+@media (max-width: 1024px) {
+    header { padding: 18px 30px; }
+    .about-content { gap: 30px; }
+    .service-item { width: 45%; }
+}
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        padding: 15px 20px;
+    }
+    header nav ul {
+        margin-top: 10px;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+    header nav ul li {
+        margin: 5px 10px;
+    }
+    .content-section {
+        padding: 50px 20px;
+    }
+    .hero h1 {
+        font-size: 2.8em;
+    }
+    .about-content {
+        flex-direction: column;
+        text-align: center;
+    }
+    .profile-photo {
+        margin-bottom: 20px;
+    }
+    .service-item {
+        width: 90%;
+    }
+}
